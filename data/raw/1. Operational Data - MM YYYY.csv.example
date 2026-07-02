@@ -1,0 +1,3 @@
+Delivery Date;Hub;Waybill ID;Store Code;Actual Distance;Max Distance;Master Distance
+01/01/2025;Hub 1;CW1;CT1;90;100;90
+# repeat for another month in new file, e.g 2. Operational Data - MM+1 YYYY.csv
