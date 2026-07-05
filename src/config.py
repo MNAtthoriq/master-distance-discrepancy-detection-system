@@ -69,7 +69,10 @@ HIDE_VALUES = True
 # ==============================================================
 # ANALYSIS CONFIGURATION
 # ==============================================================
-RIGHT_DEV_DISTANCE_TRESHOLD = float(os.getenv("RIGHT_DEV_DISTANCE_THRESHOLD")) # in %
-MZN_FREQ_STORE_THRESHOLD = int(os.getenv("MZN_FREQ_STORE_THRESHOLD")) # in count
-MZN_DIFF_DISTANCE_TRESHOLD = int(os.getenv("MZN_DIFF_DISTANCE_THRESHOLD")) # in km
+# User-configurable analysis parameters.
+# Modify these values to achieve the desired analysis results.
+# Every different dataset may require different parameter values to achieve optimal results.
+RIGHT_DEV_DISTANCE_TRESHOLD = 3.0 # in %
+MZN_FREQ_STORE_THRESHOLD = 1 # in count
+MZN_DIFF_DISTANCE_TRESHOLD = 9 # in km
 
